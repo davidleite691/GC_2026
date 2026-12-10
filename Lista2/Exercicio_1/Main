@@ -1,0 +1,43 @@
+/*
+ * Exercício 01
+ *
+ * Crie um programa que determine e escreva os números primos compreendidos
+ * entre um intervalo fornecido pelo usuário.
+ */
+import java.util.List;
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Digite o primeiro limite:");
+        if (!scanner.hasNextInt()) {
+            System.out.println("Digite um número inteiro válido.");
+            scanner.close();
+            return;
+        }
+        int inicio = scanner.nextInt();
+
+        System.out.println("Digite o segundo limite:");
+        if (!scanner.hasNextInt()) {
+            System.out.println("Digite um número inteiro válido.");
+            scanner.close();
+            return;
+        }
+        int fim = scanner.nextInt();
+        scanner.close();
+
+        NumerosPrimos numerosPrimos = new NumerosPrimos();
+        List<Integer> primos = numerosPrimos.encontrarPrimos(inicio, fim);
+
+        if (primos.isEmpty()) {
+            System.out.println("Não há números primos no intervalo.");
+        } else {
+            System.out.println("Números primos no intervalo:");
+            for (int primo : primos) {
+                System.out.println(primo);
+            }
+        }
+    }
+}
