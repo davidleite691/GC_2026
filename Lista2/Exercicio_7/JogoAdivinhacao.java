@@ -1,12 +1,3 @@
-/*
- * Exercício 07
- *
- * Crie um jogo de adivinhação para descobrir quantos soldados os 300
- * espartanos irão enfrentar. O usuário deve digitar um palpite. Se o
- * palpite for menor que 300.000, Leônidas deve dizer “Um pouco mais!”. Se
- * for maior, deve dizer “Um pouco menos!”. O jogo termina quando o usuário
- * acerta.
- */
 public class JogoAdivinhacao {
     private final int resposta;
 
